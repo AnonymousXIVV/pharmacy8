@@ -1,0 +1,32 @@
+VERDICT: REJECTED
+The diff is not safe to ship yet because it introduces a concrete stored-XSS vector (and related UI breakage) in the new pharmacy admin panel.
+
+Critical findings:
+- `static/js/pharmacy-panel.js` builds inline `onclick="... 'VALUE' ..."` handlers for delete actions using product/category/discount names and codes, but the `esc()` helper does not escape single quotes. Any value containing `'` breaks the handler; crafted values can inject JavaScript into the admin page. This is both a functional bug (buttons fail for common names like "Children's") and a security issue (stored XSS across admin users).
+- `pharmacy_discount_update.php` does not enforce the same value constraints as create (percentage range, fixed >= 1). PATCH can persist invalid discount values, undermining the “full CRUD” contract and causing downstream pricing logic risk.
+
+Security:
+- Serious violation observed: stored XSS risk in admin UI due to unsafe interpolation into inline event-handler JavaScript.
+
+Next actions:
+1) Remove inline JS string interpolation for record names/codes (prefer event listeners with `data-*` attributes), or at minimum escape single quotes/backslashes robustly for JS-string context.
+2) Add server-side parity validation in `pharmacy_discount_update.php` matching create rules for `type`, `value`, and related numeric constraints.
+3) Add targeted regression tests/manual checks: names with apostrophes and hostile payload strings; invalid discount PATCH payloads should return 400.
+
+VERDICT: REJECTED
+VERDICT: REJECTED
+The diff is not safe to ship yet because it introduces a concrete stored-XSS vector (and related UI breakage) in the new pharmacy admin panel.
+
+Critical findings:
+- `static/js/pharmacy-panel.js` builds inline `onclick="... 'VALUE' ..."` handlers for delete actions using product/category/discount names and codes, but the `esc()` helper does not escape single quotes. Any value containing `'` breaks the handler; crafted values can inject JavaScript into the admin page. This is both a functional bug (buttons fail for common names like "Children's") and a security issue (stored XSS across admin users).
+- `pharmacy_discount_update.php` does not enforce the same value constraints as create (percentage range, fixed >= 1). PATCH can persist invalid discount values, undermining the “full CRUD” contract and causing downstream pricing logic risk.
+
+Security:
+- Serious violation observed: stored XSS risk in admin UI due to unsafe interpolation into inline event-handler JavaScript.
+
+Next actions:
+1) Remove inline JS string interpolation for record names/codes (prefer event listeners with `data-*` attributes), or at minimum escape single quotes/backslashes robustly for JS-string context.
+2) Add server-side parity validation in `pharmacy_discount_update.php` matching create rules for `type`, `value`, and related numeric constraints.
+3) Add targeted regression tests/manual checks: names with apostrophes and hostile payload strings; invalid discount PATCH payloads should return 400.
+
+VERDICT: REJECTED

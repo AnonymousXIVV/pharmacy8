@@ -1,0 +1,32 @@
+{
+    "settings": {
+        "platformName": "GrandRX Pharmacy",
+        "platformAbbreviation": "RX",
+        "platformYear": "2025",
+        "platformPhone": "+44 (0)20 7123 4567",
+        "platformAddress": "12 Cavendish Square, London, W1G 9DE",
+        "supportEmail": "support@grandrx.co.uk",
+        "heroHeader": "Your health,\\ndelivered.",
+        "heroStatement": "Trusted medicines, vitamins and prescription treatments \u2014 ordered online, dispensed safely, delivered fast.",
+        "baseCurrency": "GBP",
+        "registrationEnabled": true,
+        "kycRequiredForWithdrawals": false,
+        "twoFactorAuthEnabled": true,
+        "sessionTimeoutMinutes": 30,
+        "maxFailedLoginAttempts": 5,
+        "primaryColor": "#4D82F0",
+        "secondaryColor": "#0D1220",
+        "accentColor": "#2DD4BF",
+        "buttonColor": "#4D82F0",
+        "backgroundColor": "#0D0F15",
+        "textColor": "#DDE4F0",
+        "userFees": {
+            "depositFee": 0,
+            "withdrawalFee": 0,
+            "tradingFee": 0
+        },
+        "clientFees": [],
+        "customThemes": [],
+        "availableDepositAssets": []
+    }
+}

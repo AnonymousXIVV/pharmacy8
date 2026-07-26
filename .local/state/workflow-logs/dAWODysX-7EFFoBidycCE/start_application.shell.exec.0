@@ -1,0 +1,53 @@
+[162] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[164] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[166] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[167] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[168] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[163] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[169] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[165] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[128] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[171] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[170] [Sat Jul 25 13:10:02 2026] PHP 8.2.23 Development Server (http://0.0.0.0:5000) started
+[171] [Sat Jul 25 13:10:03 2026] 127.0.0.1:57816 Accepted
+[171] [Sat Jul 25 13:10:03 2026] 127.0.0.1:57816 Closing
+[163] [Sat Jul 25 13:10:20 2026] 127.0.0.1:36396 Accepted
+[163] [Sat Jul 25 13:10:20 2026] 127.0.0.1:36396 Closing
+[171] [Sat Jul 25 13:10:25 2026] 127.0.0.1:36412 Accepted
+[171] [Sat Jul 25 13:10:25 2026] 127.0.0.1:36412 Closing
+[166] [Sat Jul 25 13:10:27 2026] 127.0.0.1:57276 Accepted
+[166] [Sat Jul 25 13:10:27 2026] 127.0.0.1:57276 Closing
+[162] [Sat Jul 25 13:10:27 2026] 127.0.0.1:57280 Accepted
+[162] [Sat Jul 25 13:10:27 2026] 127.0.0.1:57280 [200]: GET /favicon.ico
+[162] [Sat Jul 25 13:10:27 2026] 127.0.0.1:57280 Closing
+[169] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57284 Accepted
+[169] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57284 Closing
+[165] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57286 Accepted
+[165] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57286 [200]: GET /static/css/main.4895af83.css
+[165] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57286 Closing
+[166] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57298 Accepted
+[167] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57308 Accepted
+[171] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57320 Accepted
+[166] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57298 [200]: GET /static/js/main.58f96a9b.js
+[166] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57298 Closing
+[167] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57308 [200]: GET /static/js/wl-panel.js
+[167] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57308 Closing
+[171] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57320 [200]: GET /static/js/pharmacy-panel.js
+[171] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57320 Closing
+[171] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57330 Accepted
+[171] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57330 [200]: GET /favicon.ico
+[171] [Sat Jul 25 13:10:29 2026] 127.0.0.1:57330 Closing
+[171] [Sat Jul 25 13:10:46 2026] 127.0.0.1:46408 Accepted
+[171] [Sat Jul 25 13:10:46 2026] 127.0.0.1:46408 Closing
+[169] [Sat Jul 25 13:10:46 2026] 127.0.0.1:52722 Accepted
+[169] [Sat Jul 25 13:10:46 2026] 127.0.0.1:52722 [200]: GET /static/css/main.4895af83.css
+[169] [Sat Jul 25 13:10:46 2026] 127.0.0.1:52722 Closing
+[169] [Sat Jul 25 13:10:46 2026] 127.0.0.1:52730 Accepted
+[169] [Sat Jul 25 13:10:46 2026] 127.0.0.1:52730 [200]: GET /static/js/main.58f96a9b.js
+[169] [Sat Jul 25 13:10:46 2026] 127.0.0.1:52730 Closing
+[166] [Sat Jul 25 13:10:47 2026] 127.0.0.1:52736 Accepted
+[166] [Sat Jul 25 13:10:47 2026] 127.0.0.1:52736 [200]: GET /static/js/wl-panel.js
+[166] [Sat Jul 25 13:10:47 2026] 127.0.0.1:52736 Closing
+[167] [Sat Jul 25 13:10:48 2026] 127.0.0.1:52744 Accepted
+[167] [Sat Jul 25 13:10:48 2026] 127.0.0.1:52744 [200]: GET /static/js/pharmacy-panel.js
+[167] [Sat Jul 25 13:10:48 2026] 127.0.0.1:52744 Closing
